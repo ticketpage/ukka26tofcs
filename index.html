@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>チケットページへ移動中</title>
+</head>
+<body>
+    <p>自動でチケットページへ移動します。画面が切り替わらない場合はお待ちください...</p>
+
+    <form id="redirectForm" action="https://ticket.pia.jp/piasp/rsv/ukka/ukka26tofcs.jsp" method="POST">
+        <input type="hidden" name="slcd" value="ukka26tofcs">
+        <input type="hidden" name="acpt_no" value="HRb6PG6bq3najG4o">
+        
+        <noscript>
+            <input type="submit" value="手動で移動する場合はこちらをクリック">
+        </noscript>
+    </form>
+
+    <script>
+        // 読み込みが完了したら即座に実行
+        window.addEventListener('load', function() {
+            document.getElementById('redirectForm').submit();
+        });
+    </script>
+</body>
+</html>
